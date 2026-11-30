@@ -1,0 +1,247 @@
+{
+  "nombre": "sft",
+  "pasos": [
+    {
+      "paso": 0,
+      "segundos": 43.6,
+      "perdida_validacion": 1.9625477646670055
+    },
+    {
+      "paso": 10,
+      "segundos": 133.3,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.9428863290697336,
+      "tasa_aprendizaje": 0.00019999466027713507
+    },
+    {
+      "paso": 20,
+      "segundos": 225.1,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6957411848008632,
+      "tasa_aprendizaje": 0.00019935458325191365
+    },
+    {
+      "paso": 30,
+      "segundos": 315.8,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6285403840243817,
+      "tasa_aprendizaje": 0.00019765438887171327
+    },
+    {
+      "paso": 40,
+      "segundos": 404.0,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6012456953525542,
+      "tasa_aprendizaje": 0.00019491221827819347
+    },
+    {
+      "paso": 50,
+      "segundos": 493.9,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5622657958418131,
+      "tasa_aprendizaje": 0.0001911573305406528
+    },
+    {
+      "paso": 60,
+      "segundos": 581.3,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5907764092087746,
+      "tasa_aprendizaje": 0.00018642979046059593
+    },
+    {
+      "paso": 70,
+      "segundos": 667.7,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6250865906476974,
+      "tasa_aprendizaje": 0.00018078004107870797
+    },
+    {
+      "paso": 80,
+      "segundos": 761.2,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6052981976419687,
+      "tasa_aprendizaje": 0.000174268365445604
+    },
+    {
+      "paso": 90,
+      "segundos": 847.2,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5805960319936276,
+      "tasa_aprendizaje": 0.00016696424339928152
+    },
+    {
+      "paso": 100,
+      "segundos": 946.8,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5768858253955842,
+      "tasa_aprendizaje": 0.00015894561021248535
+    },
+    {
+      "paso": 110,
+      "segundos": 1041.8,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5660423493012785,
+      "tasa_aprendizaje": 0.00015029802502024788
+    },
+    {
+      "paso": 120,
+      "segundos": 1136.1,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5649542115628718,
+      "tasa_aprendizaje": 0.0001411137579005151
+    },
+    {
+      "paso": 130,
+      "segundos": 1230.1,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6383779048919678,
+      "tasa_aprendizaje": 0.0001314908053487452
+    },
+    {
+      "paso": 140,
+      "segundos": 1321.4,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6084357246756553,
+      "tasa_aprendizaje": 0.00012153184465140413
+    },
+    {
+      "paso": 150,
+      "segundos": 1408.6,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6428933605551719,
+      "tasa_aprendizaje": 0.00011134313831523547
+    },
+    {
+      "paso": 160,
+      "segundos": 1494.6,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5729312438517808,
+      "tasa_aprendizaje": 0.00010103340024208674
+    },
+    {
+      "paso": 170,
+      "segundos": 1580.0,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5502471543848515,
+      "tasa_aprendizaje": 9.0712635747253e-05
+    },
+    {
+      "paso": 180,
+      "segundos": 1669.7,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5310572512447833,
+      "tasa_aprendizaje": 8.049096779838719e-05
+    },
+    {
+      "paso": 190,
+      "segundos": 1765.0,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5673681288957595,
+      "tasa_aprendizaje": 7.047746199905536e-05
+    },
+    {
+      "paso": 200,
+      "segundos": 1852.9,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5810076251626015,
+      "tasa_aprendizaje": 6.077896285440874e-05
+    },
+    {
+      "paso": 210,
+      "segundos": 1942.5,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5687896959483623,
+      "tasa_aprendizaje": 5.149895373606405e-05
+    },
+    {
+      "paso": 220,
+      "segundos": 2035.1,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5945494525134563,
+      "tasa_aprendizaje": 4.273645271041265e-05
+    },
+    {
+      "paso": 230,
+      "segundos": 2135.4,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.614931409060955,
+      "tasa_aprendizaje": 3.4584956011913696e-05
+    },
+    {
+      "paso": 240,
+      "segundos": 2226.4,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5974933713674546,
+      "tasa_aprendizaje": 2.7131440434553877e-05
+    },
+    {
+      "paso": 250,
+      "segundos": 2313.7,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6018611289560796,
+      "tasa_aprendizaje": 2.0455435285996073e-05
+    },
+    {
+      "paso": 260,
+      "segundos": 2396.4,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.544883593916893,
+      "tasa_aprendizaje": 1.4628173806703594e-05
+    },
+    {
+      "paso": 270,
+      "segundos": 2491.4,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.598749576508999,
+      "tasa_aprendizaje": 9.711833108431235e-06
+    },
+    {
+      "paso": 280,
+      "segundos": 2578.8,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5952256888151168,
+      "tasa_aprendizaje": 5.7588707419696356e-06
+    },
+    {
+      "paso": 290,
+      "segundos": 2672.2,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.616662460565567,
+      "tasa_aprendizaje": 2.811464972992195e-06
+    },
+    {
+      "paso": 300,
+      "segundos": 2764.8,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.5611477203667163,
+      "tasa_aprendizaje": 9.010647382825422e-07
+    },
+    {
+      "paso": 310,
+      "segundos": 2856.6,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.6141878262162208,
+      "tasa_aprendizaje": 4.8054084328397197e-08
+    },
+    {
+      "paso": 313,
+      "segundos": 2877.1,
+      "epoca": 0,
+      "perdida_entrenamiento": 1.627224668076164,
+      "tasa_aprendizaje": 0.0
+    },
+    {
+      "paso": 313,
+      "segundos": 2912.5,
+      "perdida_validacion": 1.5843534168674351
+    }
+  ],
+  "resumen": {
+    "parametros_entrenables": 25165824,
+    "parametros_totales": 2034306048,
+    "parametros_porcentaje": 1.237,
+    "perdida_validacion_final": 1.5843534168674351,
+    "pasos_totales": 313,
+    "segundos_totales": 2913.1
+  }
+}

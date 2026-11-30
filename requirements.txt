@@ -1,0 +1,6 @@
+# Kaggle ya trae torch, transformers, peft, accelerate, datasets, pandas y matplotlib.
+# No se fijan sus versiones para no reemplazar el PyTorch del entorno.
+# Pensado para el entorno de Kaggle con Python 3.13, torch 2.11, transformers 5.20 y peft 0.21.
+bitsandbytes>=0.48
+sentencepiece
+protobuf

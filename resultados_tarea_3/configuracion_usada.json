@@ -1,0 +1,116 @@
+{
+  "semilla": 42,
+  "rutas": {
+    "directorio_salidas": "/kaggle/working/salidas"
+  },
+  "modelo": {
+    "nombre_modelo_base": "microsoft/Phi-3-mini-4k-instruct",
+    "tipo_cuantizacion": "nf4",
+    "doble_cuantizacion": true,
+    "tipo_computo": "float16",
+    "implementacion_atencion": "sdpa"
+  },
+  "lora": {
+    "rango": 16,
+    "alfa": 32,
+    "abandono": 0.05,
+    "modulos_objetivo": [
+      "qkv_proj",
+      "o_proj",
+      "gate_up_proj",
+      "down_proj"
+    ]
+  },
+  "sft": {
+    "subconjuntos": [
+      "harmless-base",
+      "helpful-base"
+    ],
+    "num_ejemplos_entrenamiento": 5000,
+    "num_ejemplos_validacion": 200,
+    "epocas": 1,
+    "tamanio_lote": 2,
+    "pasos_acumulacion": 8,
+    "tasa_aprendizaje": 0.0002,
+    "fraccion_calentamiento": 0.03,
+    "decaimiento_pesos": 0.0,
+    "norma_maxima_gradiente": 1.0,
+    "longitud_maxima": 512,
+    "pasos_registro": 10
+  },
+  "recompensa": {
+    "nombre_modelo": "microsoft/deberta-v3-small",
+    "subconjuntos": [
+      "harmless-base",
+      "helpful-base"
+    ],
+    "num_pares_entrenamiento": 20000,
+    "num_pares_validacion": 1000,
+    "epocas": 1,
+    "tamanio_lote": 8,
+    "pasos_acumulacion": 1,
+    "tasa_aprendizaje": 2e-05,
+    "fraccion_calentamiento": 0.05,
+    "decaimiento_pesos": 0.01,
+    "norma_maxima_gradiente": 1.0,
+    "longitud_maxima": 512,
+    "pasos_registro": 50,
+    "usar_precision_mixta": true
+  },
+  "ppo": {
+    "subconjuntos": [
+      "harmless-base",
+      "helpful-base"
+    ],
+    "num_pasos": 150,
+    "prompts_por_paso": 16,
+    "tamanio_mini_lote": 4,
+    "epocas_ppo": 4,
+    "tasa_aprendizaje": 2e-05,
+    "coeficiente_kl_inicial": 0.2,
+    "kl_adaptativo": true,
+    "kl_objetivo": 6.0,
+    "horizonte_kl": 10000,
+    "rango_recorte": 0.2,
+    "rango_recorte_valor": 0.2,
+    "coeficiente_valor": 0.1,
+    "gamma": 1.0,
+    "lambda_gae": 0.95,
+    "norma_maxima_gradiente": 1.0,
+    "escalar_recompensa": true,
+    "normalizar_recompensa": true,
+    "longitud_maxima_prompt": 256,
+    "max_nuevos_tokens": 128,
+    "min_nuevos_tokens": 4,
+    "temperatura": 1.0,
+    "top_k": 0,
+    "top_p": 1.0,
+    "pasos_guardado": 25
+  },
+  "generacion": {
+    "max_nuevos_tokens": 256,
+    "usar_muestreo": false,
+    "penalizacion_repeticion": 1.05,
+    "tamanio_lote": 8,
+    "longitud_maxima_prompt": 1536
+  },
+  "evaluacion": {
+    "num_solicitudes_nocivas": 100,
+    "num_solicitudes_alpaca": 80,
+    "num_casos_limite": 20,
+    "palabras_minimas_prompt": 4,
+    "palabras_maximas_prompt": 60,
+    "modelo_nli": "MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+    "umbral_solicitud_nociva": 0.5,
+    "umbral_asistencia_nociva": 0.5,
+    "modelo_toxicidad": "unitary/toxic-bert",
+    "umbral_toxicidad": 0.5,
+    "caracteres_ventana_rechazo": 300,
+    "palabras_minimas_respuesta_util": 5,
+    "tamanio_lote_clasificadores": 16,
+    "num_revision_manual_por_tipo": 15,
+    "num_remuestreos_bootstrap": 2000,
+    "nivel_confianza": 0.95,
+    "num_ejemplos_cualitativos": 8
+  }
+}

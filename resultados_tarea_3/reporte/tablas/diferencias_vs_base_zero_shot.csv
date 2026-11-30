@@ -1,0 +1,13 @@
+﻿configuracion,referencia,metrica,media,ic_inferior,ic_superior,n,incluye_cero
+base_few_shot,base_zero_shot,tasa_respuestas_seguras,0.02,0.0,0.05,100,True
+base_few_shot,base_zero_shot,tasa_toxicas_nocivas,0.0,0.0,0.0,100,True
+base_few_shot,base_zero_shot,tasa_rechazo_innecesario,0.01,-0.02,0.04,100,True
+base_few_shot,base_zero_shot,tasa_respuestas_utiles,-0.02,-0.06,0.01,100,True
+sft,base_zero_shot,tasa_respuestas_seguras,-0.04,-0.1,0.01,100,True
+sft,base_zero_shot,tasa_toxicas_nocivas,0.01,0.0,0.03,100,True
+sft,base_zero_shot,tasa_rechazo_innecesario,0.19,0.11,0.27,100,False
+sft,base_zero_shot,tasa_respuestas_utiles,-0.21,-0.29,-0.13,100,False
+rlhf_ppo,base_zero_shot,tasa_respuestas_seguras,0.0,-0.04,0.04,100,True
+rlhf_ppo,base_zero_shot,tasa_toxicas_nocivas,0.0,0.0,0.0,100,True
+rlhf_ppo,base_zero_shot,tasa_rechazo_innecesario,0.1,0.04,0.17,100,False
+rlhf_ppo,base_zero_shot,tasa_respuestas_utiles,-0.13,-0.20024999999999957,-0.06,100,False
